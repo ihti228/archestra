@@ -58,3 +58,4 @@ export { default as toolRoutes } from "./tool";
 export { default as userRoutes } from "./user";
 export { default as userTokenRoutes } from "./user-token";
 export { default as virtualApiKeysRoutes } from "./virtual-api-keys";
+export { default as siteAnnouncementRoutes } from "./site-announcements";
